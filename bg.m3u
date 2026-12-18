@@ -1,211 +1,211 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-id="БНТ 1 HD.bg" tvg-chno="1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2a/Logo_of_BNT_1_%282018-%29.svg",BNT 1
-https://cdn4.glebul.com/hls/bnt-1-hd/index.m3u8?e=1797613321&hash=I_9ewcMbXXHYiWuxVuErVw
+https://cdn3.glebul.com/hls/bnt-1-hd/index.m3u8?e=1797616922&hash=3jHs2qS80etEgr3zU-Qidg
 
 #EXTINF:-1 tvg-id="bTV HD.bg" tvg-chno="2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ae/BTV_Bulgaria_logo.svg",BTV HD
-https://cdn4.glebul.com/hls/btv-hd/index.m3u8?e=1797613333&hash=-sgqV_cifmCpbkcfYJQybQ
+https://cdn4.glebul.com/hls/btv-hd/index.m3u8?e=1797616933&hash=u0H_i2Jv9ovBncxKclOEtQ
 
 #EXTINF:-1 tvg-id="Нова HD.bg" tvg-chno="3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/Nova_logo_re.svg",NOVA HD
-https://cdn2.glebul.com/hls/nova-tv-hd/index.m3u8?e=1797613344&hash=B-q8QS73vHfNITMpKVPTjQ
+https://cdn2.glebul.com/hls/nova-tv-hd/index.m3u8?e=1797616944&hash=W6JH4ex8NBhKYoJgwtqdCQ
 
 #EXTINF:-1 tvg-id="bTV Action HD.bg" tvg-chno="4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4e/BTV_Action_Bulgaria_logo.svg",BTV Action HD
-https://cdn4.glebul.com/hls/btv-action-hd/index.m3u8?e=1797613355&hash=T-NM81hPbPq8qOiVEnQYJA
+https://cdn4.glebul.com/hls/btv-action-hd/index.m3u8?e=1797616955&hash=0pmHKP41daRExAolynC8SA
 
 #EXTINF:-1 tvg-id="bTV Cinema HD.bg" tvg-chno="5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/68/BTV_Cinema_2016_logo.png",BTV Cinema HD
-https://cdn5.glebul.com/hls/btv-cinema-hd/index.m3u8?e=1797613366&hash=CeM0re4ffua8g35t0oJ62g
+https://cdn3.glebul.com/hls/btv-cinema-hd/index.m3u8?e=1797616966&hash=sJey0edjQcyPV0kix_C1Gw
 
 #EXTINF:-1 tvg-id="bTV Comedy HD.bg" tvg-chno="6" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/BTV_Comedy_Bulgaria_logo.svg",BTV Comedy HD
-https://cdn2.glebul.com/hls/btv-comedy-hd/index.m3u8?e=1797613377&hash=Z_r4TZM_B1HZLJ8-qB57rw
+https://cdn5.glebul.com/hls/btv-comedy-hd/index.m3u8?e=1797616977&hash=Gh7ZS5q-1VJMd-j7aaIJZQ
 
 #EXTINF:-1 tvg-id="Diema HD.bg" tvg-chno="7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/Diema_Bulgaria_logo.svg",Diema HD
-https://cdn4.glebul.com/hls/diema-hd/index.m3u8?e=1797613388&hash=sndkLsChB4KFHCIOwIURLQ
+https://cdn5.glebul.com/hls/diema-hd/index.m3u8?e=1797616989&hash=0XukJtB_lf5ayJpbwT4dIQ
 
 #EXTINF:-1 tvg-id="kinonova.bg" tvg-chno="8" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a2/Kino_Nova_Bulgaria_logo.svg",Kino Nova
-https://cdn3.glebul.com/hls/kino-nova-hd/index.m3u8?e=1797613399&hash=9x4mo_KKuJJO4VUtSSA_Mw
+https://cdn3.glebul.com/hls/kino-nova-hd/index.m3u8?e=1797617000&hash=0cRP-C2vDSZcDu4nRsFLow
 
 #EXTINF:-1 tvg-id="БНТ 2 HD.bg" tvg-chno="9" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2f/Logo_of_BNT_2_%282018-%29.svg",BNT 2
-https://cdn3.glebul.com/hls/bnt-2/index.m3u8?e=1797613410&hash=4IX118cqk4P4weSWka1T7Q
+https://cdn2.glebul.com/hls/bnt-2/index.m3u8?e=1797617011&hash=9s_xXSqFsp3YBETUVYnUkA
 
 #EXTINF:-1 tvg-id="БНТ 3 HD.bg" tvg-chno="10" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a2/Logo_of_BNT_3_%282018-%29.svg",BNT 3
-https://cdn3.glebul.com/hls/bnt-3-hd/index.m3u8?e=1797613421&hash=b-JnkKOR-QoTnDIC6yssmQ
+https://cdn3.glebul.com/hls/bnt-3-hd/index.m3u8?e=1797617022&hash=cRz3dMicrEuItWDNdmP8wg
 
 #EXTINF:-1 tvg-id="БНТ 4 HD.bg" tvg-chno="11" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d7/Logo_of_BNT_4_%282018-%29.svg",BNT 4
-https://cdn5.glebul.com/hls/bnt-4/index.m3u8?e=1797613433&hash=3HHKwgd3iK-btllBrxmbYw
+https://cdn5.glebul.com/hls/bnt-4/index.m3u8?e=1797617033&hash=AsfugZVdklYy2BzwaMRlxQ
 
 #EXTINF:-1 tvg-id="Diema Family HD.bg" tvg-chno="12" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Diema_Family_Bulgaria_logo.svg/2048px-Diema_Family_Bulgaria_logo.svg.png",Diema Family HD
-https://cdn2.glebul.com/hls/diema-family-hd/index.m3u8?e=1797613444&hash=PjiWTKWDoKvu92_9NHrl3g
+https://cdn3.glebul.com/hls/diema-family-hd/index.m3u8?e=1797617044&hash=qWFudSX-jX7sp0vAsDqSjA
 
 #EXTINF:-1 tvg-id="bTV Story HD.bg" tvg-chno="13" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Crop-logo-btv-story.svg",BTV Story HD
-https://cdn5.glebul.com/hls/btv-story-hd/index.m3u8?e=1797613455&hash=oRnnY7WOf7IwXt_UvdrHJw
+https://cdn5.glebul.com/hls/btv-story-hd/index.m3u8?e=1797617055&hash=AZ9XGwtbPfCw45eoZVfvew
 
 #EXTINF:-1 tvg-id="Diema Sport HD.bg" tvg-chno="14" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/90/DiemaSport-logo.svg",Diema Sport HD
-https://cdn5.glebul.com/hls/diema-sport-hd/index.m3u8?e=1797613466&hash=rjxWg_H81xAuA2wYffNMnA
+https://cdn4.glebul.com/hls/diema-sport-hd/index.m3u8?e=1797617066&hash=aprNPIsTITORxXJ5vWqPnw
 
 #EXTINF:-1 tvg-id="Diema Sport 2 HD.bg" tvg-chno="15" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/49/DiemaSport2-logo.svg",Diema Sport 2 HD
-https://cdn2.glebul.com/hls/diema-sport-2-hd/index.m3u8?e=1797613477&hash=ukWqMqYHvWQhh1NiDVGpCQ
+https://cdn4.glebul.com/hls/diema-sport-2-hd/index.m3u8?e=1797617077&hash=OCj7pKvsS_ns8wOcxuMEaw
 
 #EXTINF:-1 tvg-id="Diema Sport 3 HD.bg" tvg-chno="16" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f6/DiemaSport3logo.png",Diema Sport 3 HD
-https://cdn2.glebul.com/hls/diema-sport-3-hd/index.m3u8?e=1797613488&hash=5eBQRirNVZ0b8Pfyo14zNA
+https://cdn3.glebul.com/hls/diema-sport-3-hd/index.m3u8?e=1797617088&hash=N9JmVkacl5b56PF_-PIHzQ
 
 #EXTINF:-1 tvg-id="MAX One HD.bg" tvg-chno="17" tvg-logo="https://www.a1.bg/mgw-web/cms/media?Name=maxone-logo&Size=default&cacheId=",Max One HD
-https://cdn3.glebul.com/hls/max-one-hd/index.m3u8?e=1797613499&hash=fqyrUf2g_mB4jEmQkrEnBw
+https://cdn5.glebul.com/hls/max-one-hd/index.m3u8?e=1797617099&hash=QEF5KMs8vTU6Ms3qwEsLVA
 
 #EXTINF:-1 tvg-id="MAX Sport 1 HD.bg" tvg-chno="18" tvg-logo="https://maxsport.live/wp-content/uploads/2024/07/max-sport-1-logo-1024x182.png",Max Sport 1 HD
-https://cdn4.glebul.com/hls/max-sport-1-hd/index.m3u8?e=1797613510&hash=ISJ-hjclV_q6Z1UiKmqvow
+https://cdn5.glebul.com/hls/max-sport-1-hd/index.m3u8?e=1797617110&hash=wTDgvoEuw86TS5HAKy6JOg
 
 #EXTINF:-1 tvg-id="MAX Sport 2 HD.bg" tvg-chno="19" tvg-logo="https://maxsport.live/wp-content/uploads/2024/07/max-sport-2-logo-1024x182.png",Max Sport 2 HD
-https://cdn3.glebul.com/hls/max-sport-2-hd/index.m3u8?e=1797613521&hash=YtOPfw7JskW8aHw5opDKWw
+https://cdn5.glebul.com/hls/max-sport-2-hd/index.m3u8?e=1797617121&hash=sJp-OeUu4droiwY0Vw6bUA
 
 #EXTINF:-1 tvg-id="MAX Sport 3 HD.bg" tvg-chno="20" tvg-logo="https://maxsport.live/wp-content/uploads/2024/07/max-sport-3-logo-1024x182.png",Max Sport 3 HD
-https://cdn5.glebul.com/hls/max-sport-3-hd/index.m3u8?e=1797613532&hash=tLQfppb1gTbHkhu4-Fsmng
+https://cdn4.glebul.com/hls/max-sport-3-hd/index.m3u8?e=1797617133&hash=wt4ObzUmrOEnK4F6GANC5g
 
 #EXTINF:-1 tvg-id="MAX Sport 4 HD.bg" tvg-chno="21" tvg-logo="https://maxsport.live/wp-content/uploads/2024/07/max-sport-4-logo-1024x182.png",Max Sport 4 HD
-https://cdn2.glebul.com/hls/max-sport-4-hd/index.m3u8?e=1797613543&hash=9GpaHVMcIWt4kLU1H7ECgw
+https://cdn2.glebul.com/hls/max-sport-4-hd/index.m3u8?e=1797617144&hash=udH0GoKlA1YYsSHE5t4tWg
 
 #EXTINF:-1 tvg-id="Eurosport 1 HD.bg" tvg-chno="22" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Eurosport_1_Logo_2015.svg/2560px-Eurosport_1_Logo_2015.svg.png",Eurosport 1 HD
-https://cdn2.glebul.com/hls/eurosport-1-hd/index.m3u8?e=1797613554&hash=l3kdB1qNw7zACUDcXgjotg
+https://cdn5.glebul.com/hls/eurosport-1-hd/index.m3u8?e=1797617155&hash=Ox48m5RDsLIhQGqw08Dvbg
 
 #EXTINF:-1 tvg-id="Eurosport 2 HD.bg" tvg-chno="23" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Eurosport_2_Logo_2015.svg/2560px-Eurosport_2_Logo_2015.svg.png",Eurosport 2 HD
-https://cdn4.glebul.com/hls/eurosport-2-hd/index.m3u8?e=1797613566&hash=GcbQsN4UCDv9iqGOsmGmYg
+https://cdn4.glebul.com/hls/eurosport-2-hd/index.m3u8?e=1797617166&hash=92cWyDSe6064MK8-f320sg
 
 #EXTINF:-1 tvg-id="Ring HD.bg" tvg-chno="24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/RING_Bulgaria_logo.svg",Ring BG HD
-https://cdn4.glebul.com/hls/ring-bg-hd/index.m3u8?e=1797613577&hash=PXPAsEjqQzwXbiGtoeWczA
+https://cdn4.glebul.com/hls/ring-bg-hd/index.m3u8?e=1797617177&hash=7tMZcIRA1U0xLT4wcD51-g
 
 #EXTINF:-1 tvg-id="24 Kitchen HD.bg" tvg-chno="25" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/24kitchen.png",24 Kitchen HD
-https://cdn3.glebul.com/hls/24-kitchen-hd/index.m3u8?e=1797613588&hash=ADfYo0d3IkNuqx0rwkzpEA
+https://cdn3.glebul.com/hls/24-kitchen-hd/index.m3u8?e=1797617188&hash=l-VArXkAO1L1H6lTaYWQWQ
 
 #EXTINF:-1 tvg-id="BulgariaOnAir HD.bg" tvg-chno="26" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/33/Bulgaria_On_Air_TV_logo.svg",Bulgaria On Air
-https://cdn2.glebul.com/hls/bulgaria-on-air-hd/index.m3u8?e=1797613599&hash=KSdAkpIsSjp5y0-jRyw_hA
+https://cdn3.glebul.com/hls/bulgaria-on-air-hd/index.m3u8?e=1797617199&hash=lpF7JklqSBgAuQcvQ1ABKg
 
 #EXTINF:-1 tvg-id="Euronews BG HD.bg" tvg-chno="27" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0a/EuronewsBG_logo.svg",Euronews Bulgaria HD
-https://cdn2.glebul.com/hls/euronews-bulgaria-hd/index.m3u8?e=1797613610&hash=IV8S_I-VuylaMZ3ROaKCPA
+https://cdn3.glebul.com/hls/euronews-bulgaria-hd/index.m3u8?e=1797617210&hash=qKDi-zGG4WTAvEX9u0Oihg
 
 #EXTINF:-1 tvg-id="Bloomberg BG.bg" tvg-chno="28" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_of_Bloomberg_TV_Bulgaria.png",Bloomberg TV
-https://cdn2.glebul.com/hls/bloomberg-tv-hd/index.m3u8?e=1797613621&hash=v63zbNuvfwigcjIVgsmu9A
+https://cdn4.glebul.com/hls/bloomberg-tv-hd/index.m3u8?e=1797617221&hash=I4cyZQYibMsF7ecbxenCig
 
 #EXTINF:-1 tvg-id="Nova News HD.bg" tvg-chno="29" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/21/Nova_News_Bulgaria_logo.svg",Nova News HD
-https://cdn5.glebul.com/hls/nova-news-hd/index.m3u8?e=1797613632&hash=Ej9J-g60ogUgn0CsYVI5hw
+https://cdn3.glebul.com/hls/nova-news-hd/index.m3u8?e=1797617232&hash=xYPBdB_VJvNkl9Rd6UCsXw
 
 #EXTINF:-1 tvg-id="Nova Sport HD.bg" tvg-chno="30" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/Nova_Sport_Bulgaria_logo.svg",Nova Sport HD
-https://cdn4.glebul.com/hls/nova-sport-hd/index.m3u8?e=1797613643&hash=_1aTymeOso0TnWoK5B1q3Q
+https://cdn5.glebul.com/hls/nova-sport-hd/index.m3u8?e=1797617243&hash=avtr7Y30si9oVrcgonorZg
 
 #EXTINF:-1 tvg-id="Kanal3.bg" tvg-chno="31" tvg-logo="https://live.kanal3.org/wp-content/uploads/2024/03/cropped-K3-Logo-100x100-1.png",Kanal 3
-https://cdn2.glebul.com/hls/kanal-3/index.m3u8?e=1797613654&hash=d7h8Dv1pq_iaFXIaxuS4ig
+https://cdn4.glebul.com/hls/kanal-3/index.m3u8?e=1797617255&hash=CDhpbLaUkHvBCQoIXRS4QA
 
 #EXTINF:-1 tvg-id="TV 1 HD.bg" tvg-chno="32" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/98/TV1_%28Bulgaria%29.png",TV 1
 https://cdn3.glebul.com/hls/tv-1/index.m3u8?e=1767450214&hash=U6GedB6E26AzXMiQgZpTEA
 
 #EXTINF:-1 tvg-id="VTK.bg" tvg-chno="33" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/Vtktv1.png",VTK
-https://cdn4.glebul.com/hls/vtk/index.m3u8?e=1797613687&hash=7Bh1F5mDF5prZ3oa6GSJWA
+https://cdn4.glebul.com/hls/vtk/index.m3u8?e=1797617288&hash=mmwf_3WPs5LIx-G9mmhSQA
 
 #EXTINF:-1 tvg-id="7/8 TV HD.bg" tvg-chno="34" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/fa/7-8_TV.svg/revision/latest?cb=20210516111115",7/8 TV HD
 https://cdn11.glebul.com/hls/hd-78-tv-hd/index.m3u8?e=1767450109&hash=eSJMGd_ilB3BYt9PZDmrLg
 
 #EXTINF:-1 tvg-id="СКАТ.bg" tvg-chno="35" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/%D0%A1%D0%9A%D0%90%D0%A2_logo.png",СКАТ
-https://cdn5.glebul.com/hls/skat/index.m3u8?e=1797613721&hash=nagAgjYJNK0vI2sm0s0Drw
+https://cdn5.glebul.com/hls/skat/index.m3u8?e=1797617321&hash=X_4y1281sefZMe5X8uRdYw
 
 #EXTINF:-1 tvg-id="Евроком HD.bg" tvg-chno="36" tvg-logo="https://eurocom.bg/wp-content/uploads/2025/11/eurocom_logo_512.png",Evrokom HD
-https://cdn3.glebul.com/hls/evrokom-hd/index.m3u8?e=1797613732&hash=6_kOolIw5KitbF852mgIlQ
+https://cdn3.glebul.com/hls/evrokom-hd/index.m3u8?e=1797617332&hash=BMmed2kXCCsF3pL0LqeA1Q
 
 #EXTINF:-1 tvg-id="STAR Channel HD.bg" tvg-chno="37" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Star_Channel_2023.svg",Star Channel HD
-https://cdn2.glebul.com/hls/star-channel-hd/index.m3u8?e=1797613743&hash=8dQHzWR-FT0rkAtX72pnXg
+https://cdn4.glebul.com/hls/star-channel-hd/index.m3u8?e=1797617343&hash=STE_wklePXcoLQJ958uzVQ
 
 #EXTINF:-1 tvg-id="STAR Life HD.bg" tvg-chno="38" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f9/Star_Life_2021.svg",Star Life HD
-https://cdn4.glebul.com/hls/star-life-hd/index.m3u8?e=1797613754&hash=WKiaRMiMM009F-wHWPCHqg
+https://cdn5.glebul.com/hls/star-life-hd/index.m3u8?e=1797617354&hash=SKRWYrqoDcltncgHL1wg0w
 
 #EXTINF:-1 tvg-id="STAR Crime HD.bg" tvg-chno="39" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/47/Star_Crime_2021.svg",Star Crime HD
-https://cdn3.glebul.com/hls/star-crime-hd/index.m3u8?e=1797613765&hash=iZzEa7x1zzJ5lKofA382xA
+https://cdn5.glebul.com/hls/star-crime-hd/index.m3u8?e=1797617365&hash=mrCjWUmIvSZZYuoT-jgTuw
 
 #EXTINF:-1 tvg-id="AXN.bg" tvg-chno="40" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d0/AXN_Logo_2015.png",AXN
-https://cdn5.glebul.com/hls/axn/index.m3u8?e=1797613776&hash=gb7VuArI6Nw8PQHex0UPhA
+https://cdn4.glebul.com/hls/axn/index.m3u8?e=1797617376&hash=PLkOmGhvGN07_LgQgqMa9A
 
 #EXTINF:-1 tvg-id="AXN Black.bg" tvg-chno="41" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/AXN_Black_logo_%282015%29.svg/2560px-AXN_Black_logo_%282015%29.svg.png",AXN Black
-https://cdn5.glebul.com/hls/axn-black/index.m3u8?e=1797613787&hash=WLYu_r8PVjTO01OtIKmg9g
+https://cdn4.glebul.com/hls/axn-black/index.m3u8?e=1797617387&hash=oNI16OyeK977FiZbPQ4JoA
 
 #EXTINF:-1 tvg-id="AXN White.bg" tvg-chno="42" tvg-logo="https://en.wikipedia.org/wiki/AXN_White#/media/File:AXN_White_logo_(2015).svg",AXN White
-https://cdn4.glebul.com/hls/axn-white/index.m3u8?e=1797613798&hash=Srkg4CDgCbSEvXetA7xN0A
+https://cdn2.glebul.com/hls/axn-white/index.m3u8?e=1797617399&hash=4BhBPyehqkXy-S7ozs8rng
 
 #EXTINF:-1 tvg-id="Disney.bg" tvg-chno="43" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6c/2014_Disney_Channel_logo.svg",Disney Channel
-https://cdn5.glebul.com/hls/disney-channel/index.m3u8?e=1797613809&hash=PFBwxzZqdEvoB-P3_PtcUQ
+https://cdn4.glebul.com/hls/disney-channel/index.m3u8?e=1797617410&hash=ix2aC5Vek0crKR0i76COdA
 
 #EXTINF:-1 tvg-id="Cartoon Network.bg" tvg-chno="44" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/Cartoon_Network_2010_logo.svg",Cartoon Network
-https://cdn3.glebul.com/hls/cartoon-network/index.m3u8?e=1797613821&hash=XWm3QWo5xMVXSn6Q-pm8xQ
+https://cdn5.glebul.com/hls/cartoon-network/index.m3u8?e=1797617421&hash=GeqWlFEX51rvOd_AjvcLcQ
 
 #EXTINF:-1 tvg-id="E-Kids.bg" tvg-chno="45" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1b/EKids.png",eKids
-https://cdn2.glebul.com/hls/e-kids/index.m3u8?e=1797613832&hash=XKuqmmh4hujpmU_2jRTxBA
+https://cdn5.glebul.com/hls/e-kids/index.m3u8?e=1797617432&hash=viCKt4cqHmJu0e6qoM9aBw
 
 #EXTINF:-1 tvg-id="Nickelodeon.bg" tvg-chno="46" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/2560px-Nickelodeon_2009_logo.svg.png",Nickelodeon
-https://cdn2.glebul.com/hls/nickelodeon/index.m3u8?e=1797613843&hash=NskQDnUNKCdMc5_ccc5Ajw
+https://cdn4.glebul.com/hls/nickelodeon/index.m3u8?e=1797617443&hash=LojDD_JYgdseqiE0VaWjzQ
 
 #EXTINF:-1 tvg-id="Nick Junior.bg" tvg-chno="47" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Nick_Jr._logo_2018.svg/2560px-Nick_Jr._logo_2018.svg.png",Nick Jr.
-https://cdn5.glebul.com/hls/nick-jr/index.m3u8?e=1797613854&hash=GHk_wIXqult7xOrTZD_C-w
+https://cdn2.glebul.com/hls/nick-jr/index.m3u8?e=1797617454&hash=PXi6BT1bLh_gAyF-FvkP6Q
 
 #EXTINF:-1 tvg-id="Nicktoons.bg" tvg-chno="48" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6e/Nicktoons.png",Nicktoons
-https://cdn5.glebul.com/hls/nicktoons/index.m3u8?e=1797613865&hash=DM6EK6UHzU6mqW8bMTAuIQ
+https://cdn3.glebul.com/hls/nicktoons/index.m3u8?e=1797617465&hash=qLHHf7lFr-6IOVWmbYWacw
 
 #EXTINF:-1 tvg-id="City TV HD.bg" tvg-chno="49" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b4/City_tv_bulgaria.gif",City TV
-https://cdn2.glebul.com/hls/city-tv-hd/index.m3u8?e=1797613876&hash=3MIb_ZzSTys4_vJNMqnBfg
+https://cdn5.glebul.com/hls/city-tv-hd/index.m3u8?e=1797617476&hash=5zmdnNjlKVkHot-yg0VUyw
 
 #EXTINF:-1 tvg-id="The Voice HD.bg" tvg-chno="50" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cf/TheVoiceTV-logo.png",The Voice TV
-https://cdn4.glebul.com/hls/the-voice-hd/index.m3u8?e=1797613887&hash=x7uQjbxgDsfsTnSrt593YA
+https://cdn2.glebul.com/hls/the-voice-hd/index.m3u8?e=1797617487&hash=AAn9FEhux6gpTynJG38Nfw
 
 #EXTINF:-1 tvg-id="Magic TV HD.bg" tvg-chno="51" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/vpyrqv1444742413.png",Magic TV
 https://bss1.neterra.tv/magictv/magictv.m3u8
 
 #EXTINF:-1 tvg-id="DSTV.bg" tvg-chno="52" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/vpyxtx1441296450.png",DSTV
-https://cdn4.glebul.com/hls/dstv/index.m3u8?e=1797613898&hash=kYTjVtWawCI6totBecBahw
+https://cdn2.glebul.com/hls/dstv/index.m3u8?e=1797617498&hash=hrp44U2Fz-Qr7LaOYlHbTw
 
 #EXTINF:-1 tvg-id="Планета HD.bg" tvg-chno="53" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/13/Phd1.png/revision/latest?cb=20200517141118",Planeta HD
-https://cdn3.glebul.com/hls/planeta-hd/index.m3u8?e=1797613909&hash=vd9tO5qkXDgZOr9xmFUctw
+https://cdn2.glebul.com/hls/planeta-hd/index.m3u8?e=1797617509&hash=yJFVSdb-Wl1PUXh8x52Fjw
 
 #EXTINF:-1 tvg-id="Планета Фолк HD.bg" tvg-chno="54" tvg-logo="https://predavatel.com/bg/4/dimitrovgrad_img/tv-planeta-folk2.png",Planeta Folk
-https://cdn4.glebul.com/hls/planeta-folk/index.m3u8?e=1797613920&hash=GLODCHRnhu04KoE4mN1dLg
+https://cdn2.glebul.com/hls/planeta-folk/index.m3u8?e=1797617520&hash=al97M8kBtEfsZzr0LssqDQ
 
 #EXTINF:-1 tvg-id="Folklor.bg" tvg-chno="55" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/yquuqu1463601337.png",Folklor TV
-https://cdn5.glebul.com/hls/folklor-tv/index.m3u8?e=1797613932&hash=93_muFWmBrrfCNUGCLB5Sw
+https://cdn2.glebul.com/hls/folklor-tv/index.m3u8?e=1797617532&hash=YFlE_zp8ZKXGDWX8xKwb3Q
 
 #EXTINF:-1 tvg-id="Rodina TV.bg" tvg-chno="56" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d9/Rodina_tv_bg-1.png/revision/latest?cb=20200419055102",Rodina TV
-https://cdn5.glebul.com/hls/rodina-tv/index.m3u8?e=1797613943&hash=5G9Bd-LbQSw6BYSPd3zagg
+https://cdn2.glebul.com/hls/rodina-tv/index.m3u8?e=1797617543&hash=8r8Ty7dJQ8_xcLvS6ygHQQ
 
 #EXTINF:-1 tvg-id="Тянков Фолк.bg" tvg-chno="57" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2e/Tiankovfolk.png/revision/latest/scale-to-width-down/200?cb=20200606064852",Тянков Фолк
-https://cdn2.glebul.com/hls/tiankov-tv/index.m3u8?e=1797613954&hash=hekTfv5RVm4kSOLqeHKHbA
+https://cdn3.glebul.com/hls/tiankov-tv/index.m3u8?e=1797617554&hash=IlZJCGJSoogqhhchNSjePw
 
 #EXTINF:-1 tvg-id="TiankovOrientFolk.bg" tvg-chno="58" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2f/Tiankov-orientfolk.png/revision/latest?cb=20200419062550",Tiankov Orient Folk
 https://streamer103.neterra.tv/tiankov-orient/live.m3u8
 
 #EXTINF:-1 tvg-id="Code Fashion TV.bg" tvg-chno="59" tvg-logo="https://codefashion.bg/wp-content/uploads/2025/06/codefashion-new-logo.png",Code Fashion TV HD
-https://cdn4.glebul.com/hls/code-fashion-tv-hd/index.m3u8?e=1797613965&hash=pUiP2nre5pTKFfgG25jjuA
+https://cdn4.glebul.com/hls/code-fashion-tv-hd/index.m3u8?e=1797617565&hash=evT7N9NlTjOg1rYL2Es-Ww
 
 #EXTINF:-1 tvg-id="Epic Drama HD.bg" tvg-chno="60" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fc/Epic_Drama.png",Epic Drama HD
-https://cdn4.glebul.com/hls/viasat-epic-drama-hd/index.m3u8?e=1797613976&hash=ayWhf-MrAZDiOFJ7v3w0VQ
+https://cdn4.glebul.com/hls/viasat-epic-drama-hd/index.m3u8?e=1797617576&hash=ehBI2zVKzM8d2K--wIIY2A
 
 #EXTINF:-1 tvg-id="Epic Drama HD.bg" tvg-chno="61" tvg-logo="https://viasatexplore.eu/wp-content/themes/viasat-world/logos/viasat-explore.png",Viasat Explore HD
-https://cdn4.glebul.com/hls/viasat-explore-hd/index.m3u8?e=1797613987&hash=vKazkRcMm7mC6SOgC6-fCw
+https://cdn2.glebul.com/hls/viasat-explore-hd/index.m3u8?e=1797617587&hash=ZKJ4KIO28i4cVgJFv9M4XQ
 
 #EXTINF:-1 tvg-id="Food Network HD.bg" tvg-chno="62" tvg-logo="https://en.wikipedia.org/wiki/Food_Network#/media/File:Food_Network_logo.svg",Food Network HD
-https://cdn5.glebul.com/hls/food-network-hd/index.m3u8?e=1797613998&hash=I2fs5TWYfHHyZuaLjvPZfw
+https://cdn2.glebul.com/hls/food-network-hd/index.m3u8?e=1797617598&hash=7JaYby3ojxO4g297DkCqxQ
 
 #EXTINF:-1 tvg-id="ID Extra HD.bg" tvg-chno="63" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/90/Id_xtra_large.jpg",ID Xtra HD
-https://cdn4.glebul.com/hls/id-xtra-hd/index.m3u8?e=1797614009&hash=ljkCLJej_3OnDOXlP4a9KA
+https://cdn5.glebul.com/hls/id-xtra-hd/index.m3u8?e=1797617609&hash=KyXDlqGDSJsKbfmNqSoeKg
 
 #EXTINF:-1 tvg-id="TLC HD.bg" tvg-chno="64" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/2560px-TLC_Logo.svg.png",TLC
-https://cdn3.glebul.com/hls/tlc/index.m3u8?e=1797614020&hash=tTAULJnyIR6icfkau4kDzw
+https://cdn5.glebul.com/hls/tlc/index.m3u8?e=1797617620&hash=x4XGRnQLMiC1pf1Dnkp53Q
 
 #EXTINF:-1 tvg-id="Nat Geo HD.bg" tvg-chno="65" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/Nat_Geo_HD_Logo.svg",Nat Geo HD
-https://cdn5.glebul.com/hls/nat-geo-hd/index.m3u8?e=1797614031&hash=BWFMgQpFXt2Yh1iYt5v85A
+https://cdn5.glebul.com/hls/nat-geo-hd/index.m3u8?e=1797617631&hash=HA2ePdWh5vXGRq7rntZRHg
 
 #EXTINF:-1 tvg-id="NG Wild HD.bg" tvg-chno="66" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/26/Logo_Nat_Geo_Wild.svg",Nat Geo Wild HD
-https://cdn2.glebul.com/hls/nat-geo-wild-hd/index.m3u8?e=1797614043&hash=Wwzhc49lXb-gxCzmw17hnA
+https://cdn4.glebul.com/hls/nat-geo-wild-hd/index.m3u8?e=1797617643&hash=-3RbiluX0QbKvjQmFHQFqA
 
 #EXTINF:-1 tvg-id="Discovery HD.bg" tvg-chno="67" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Discovery_Channel_-_Logo_2019.svg/2560px-Discovery_Channel_-_Logo_2019.svg.png",Discovery Channel HD
-https://cdn5.glebul.com/hls/discovery-channel-hd/index.m3u8?e=1797614054&hash=KsFNNHPElKxCjCTYe_axEw
+https://cdn5.glebul.com/hls/discovery-channel-hd/index.m3u8?e=1797617654&hash=aWv3S68iUiEnHtZLLHYTJA
 
 #EXTINF:-1 tvg-id="Travel TV.bg" tvg-chno="68" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/TravelTV-logo.png",Travel TV
-https://cdn5.glebul.com/hls/travel-tv/index.m3u8?e=1797614065&hash=FnlXpKUA0IO-wIEPhxpBzw
+https://cdn2.glebul.com/hls/travel-tv/index.m3u8?e=1797617665&hash=XlJhWp5F_jV54LC4aACWWQ
 
 #EXTINF:-1 tvg-id="Travel Channel HD.bg" tvg-chno="69" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Travel_Channel_-_Logo.svg/2560px-Travel_Channel_-_Logo.svg.png",Travel Channel HD
-https://cdn4.glebul.com/hls/travel-channel-hd/index.m3u8?e=1797614076&hash=mN7xlEtydainEgnXZkBYFg
+https://cdn2.glebul.com/hls/travel-channel-hd/index.m3u8?e=1797617676&hash=_kzkjihd_DYnmR5YpUONbw
 
 #EXTINF:-1 tvg-id="ThisisBulgariaHD.bg" tvg-chno="70" tvg-logo="",This is Bulgaria HD
 https://streamer103.neterra.tv/thisisbulgaria/live.m3u8
